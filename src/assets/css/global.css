@@ -1,0 +1,23 @@
+.page-container {
+  width: 1200px;
+  margin: 20px auto;
+}
+.card-margin {
+  margin-bottom: 20px;
+}
+.nav-bar {
+  background: #409eff;
+  height: 60px;
+  line-height: 60px;
+  padding: 0 30px;
+  color: #fff;
+  font-size: 18px;
+}
+.nav-bar a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+}
+.nav-bar a:hover {
+  text-decoration: underline;
+}
